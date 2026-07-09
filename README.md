@@ -12,6 +12,10 @@ This project demonstrates end-to-end geospatial analytics: point-in-polygon join
 
 ## Key Outputs
 
+*Both charts and the map below are generated from synthetic demo point clusters (as noted in
+the pipeline table) — this repo demonstrates geospatial techniques, it does not analyse a
+real-world dataset.*
+
 ![Spatial Distribution Analysis](outputs/01_spatial_distribution.png)
 
 ![Hotspot Detection](outputs/02_hotspot_analysis.png)
